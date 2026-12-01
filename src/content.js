@@ -16,7 +16,7 @@ export const site = {
 export const summary = {
   photo: { src: "/images/headshot.jpg", alt: "Portrait of Tyler Rydell" },
   paragraphs: [
-    "I'm an Engineering Science student at Bergen Community College with a 4.0 GPA and a passion for robotics, automation, and mechanical systems. The NASA career that interests me the most is robotics engineering (O*NET 17-2199.08), a role that researches, designs, develops, and tests robotic applications¹. I have taken a math course every term since starting at Bergen, including summer, and will finish Calculus 3 and Differential Equations in Spring 2027, completing all requirements for an A.S. in Engineering Science.",
+    "I'm an Engineering Science student at Bergen Community College with a 4.0 GPA and a passion for robotics, automation, and mechanical systems. The NASA career that interests me the most is robotics engineering, a role that researches, designs, develops, and tests robotic applications¹. I have taken a math course every term since starting at Bergen, including summer, and will finish Calculus 3 and Differential Equations in Spring 2027, completing all requirements for an A.S. in Engineering Science.",
     "On a six-person research team, I led the mechanical design of a low-cost prosthetic arm, completed the circuit design, and wrote the firmware using C++ skills from my programming courses, which taught me to apply my programming knowledge to robot control and sensor feedback. Our team placed first out of 42 teams, and we presented the continued research at the Northeast Robotics Colloquium at Princeton University.",
     "The NASA mission directorate that aligns with my future career is the Research and Technology Mission Directorate, which develops and demonstrates new space technology². One mission I would love to be a part of is AstroNav, an onboard autonomous navigation system that lets a spacecraft determine its own position and velocity and control its trajectory without commands from Earth³. I plan to transfer to a four-year university to study Mechanical Engineering or Robotics Engineering in Fall 2027, apply for NASA OSTEM internships⁴, and prepare for postgraduate studies focused on how electromechanical systems interact with the real world.",
   ],
@@ -162,7 +162,7 @@ export const pathway = [
 ];
 
 export const references = [
-  { text: "O*NET OnLine. (2026). Robotics Engineers (17-2199.08).", url: "https://www.onetonline.org/link/summary/17-2199.08" },
+  { text: "O*NET OnLine. (2026). Robotics Engineers.", url: "https://www.onetonline.org/link/summary/17-2199.08" },
   { text: "NASA. (n.d.). Research and Technology Mission Directorate.", url: "https://www.nasa.gov/rtmd/" },
   { text: "NASA. (n.d.). AstroNav.", url: "https://www.nasa.gov/mission/astronav/" },
   { text: "NASA. (n.d.). Internship Programs.", url: "https://www.nasa.gov/learning-resources/internship-programs/" },
