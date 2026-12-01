@@ -1683,3 +1683,58 @@ body {
     display: none !important;
   }
 }
+
+/* Contents grid: 6 items as 3 + 3 (2 + 2 + 2 on phones) */
+.hero__index ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.hero__index li:nth-child(3n + 1) {
+  border-left: 0;
+}
+.hero__index li:nth-child(3n + 1) a {
+  padding-left: 0;
+}
+.hero__index li:nth-child(n + 4) {
+  border-top: 1px solid var(--rule);
+}
+@media (max-width: 760px) {
+  .hero__index ul {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero__index li:nth-child(n) {
+    border-left: 1px solid var(--rule);
+    border-top: 0;
+  }
+  .hero__index li:nth-child(odd) {
+    border-left: 0;
+  }
+  .hero__index li:nth-child(n) a {
+    padding-left: 16px;
+  }
+  .hero__index li:nth-child(odd) a {
+    padding-left: 0;
+  }
+  .hero__index li:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+}
+
+@page {
+  size: letter;
+  margin: 0;
+}
+@media print {
+  .hero__char {
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+  body {
+    padding: 0.35in 0;
+  }
+  .wrap {
+    width: calc(100% - 0.8in);
+  }
+}
