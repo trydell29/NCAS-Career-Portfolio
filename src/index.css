@@ -1634,8 +1634,26 @@ body {
   .ncas-refs li {
     break-inside: avoid;
   }
-  #resume {
+  #resume,
+  #experiences,
+  #flores,
+  #vex,
+  #pathway {
     break-before: page;
+  }
+  #experiences > .divider,
+  #pathway > .divider,
+  #experiences .divider {
+    display: none;
+  }
+  #experiences .section__head,
+  #pathway .section__head {
+    padding-top: 0;
+  }
+  .project__head,
+  .section__head,
+  .ncas-exp__text h4 {
+    break-after: avoid;
   }
   #resume .section__head {
     padding-top: 0;
