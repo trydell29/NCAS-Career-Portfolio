@@ -1518,6 +1518,15 @@ body {
 .ncas-skills .ncas-nasa {
   margin: 0;
 }
+.ncas-exp__num {
+  flex-basis: 100%;
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
 .ncas-exp__title {
   margin: 0;
   font-size: clamp(1.4rem, 3vw, 2rem);

@@ -186,12 +186,13 @@ function Skills() {
   );
 }
 
-function Experience({ exp }) {
+function Experience({ exp, n }) {
   const [active, setActive] = useState(null);
   return (
     <section className="project ncas-exp" id={exp.id} aria-labelledby={`${exp.id}-title`}>
       {GEO[exp.id] && <Geo kind={GEO[exp.id][0]} className={GEO[exp.id][1]} />}
       <div className="project__head" data-reveal>
+        <p className="ncas-exp__num">Experience {n}</p>
         <h3 id={`${exp.id}-title`} className="ncas-exp__title">
           <span className="wipe">{exp.title}</span>
         </h3>
@@ -348,7 +349,7 @@ export default function App() {
           {experiences.map((e, i) => (
             <div key={e.id}>
               {i > 0 && <Divider />}
-              <Experience exp={e} />
+              <Experience exp={e} n={i + 1} />
             </div>
           ))}
         </section>
