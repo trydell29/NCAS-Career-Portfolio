@@ -33,12 +33,12 @@ export const skills = [
   {
     name: "Computer-Aided Design (Onshape, Fusion 360)",
     built: "Designed ARMin's 64:1 planetary elbow gearbox, forearm, tendon actuators, and splay joints; iterated client prototypes in Fusion 360 at Flores Engineering.",
-    nasa: "Robotics engineers use CAD software to design robotic systems¹.",
+    nasa: "Robotics engineers use CAD to design robot mechanical systems¹.",
   },
   {
     name: "Rapid Prototyping and 3D Printing (FDM and SLA)",
     built: "Manufactured, assembled, tested, and troubleshot prototypes at Flores Engineering; teach CAD, slicing, and 3D printing to students.",
-    nasa: "NASA develops and demonstrates new technology through build-and-test cycles².",
+    nasa: "NASA develops and demonstrates new technology through build-and-test cycles, much like rapid prototyping².",
   },
   {
     name: "Circuit Design, Soldering, and Power Distribution",
@@ -48,22 +48,22 @@ export const skills = [
   {
     name: "Robot Control (Odometry and PID)",
     built: "Wrote our VEX U team's entire C++ codebase using odometry and PID control in our 2025-26 rookie season.",
-    nasa: "AstroNav applies the same idea of a vehicle knowing where it is and controlling where it goes³.",
+    nasa: "AstroNav expands on those concepts, enabling a spacecraft to know where it is and determine its own path³.",
   },
   {
     name: "Engineering Mathematics and Physics",
     built: "Calculus, Linear Algebra, and calculus-based Physics with labs at Bergen.",
-    nasa: "Mathematics is a key knowledge area for robotics engineers¹.",
+    nasa: "Math is crucial for robotics engineers¹ in tasks like inverse kinematics and PID control.",
   },
   {
     name: "Technical Communication",
     built: "Gave a 10-minute research talk scored by industry engineers and professors, presented posters at two conferences, and keep our team's engineering notebook.",
-    nasa: "Robotics engineers review designs and work in teams that communicate daily¹.",
+    nasa: "Robotics engineers review designs and work in teams where collaboration and communication are key¹.",
   },
   {
     name: "Leadership and Teamwork",
     built: "President of Bergen Robotics and the STEAM Academics Association; coordinate subteams and hold them to deadlines.",
-    nasa: "Judgment and decision making is a key transferable skill for robotics engineers¹.",
+    nasa: "Leadership, judgment, and decision-making are crucial for robotics engineers to succeed¹.",
   },
 ];
 
@@ -77,7 +77,7 @@ export const experiences = [
     description:
       "I volunteered on a six-person prosthetic arm project that became a paid summer research position. I led the mechanical design, including a 64:1 planetary elbow gearbox I designed to compensate for the low efficiency of 3D-printed gears, and completed the circuit design and wrote the ESP32 C++ firmware. When the servo driver board controlling the arm's actuators burnt out, I found the servos' combined stall current exceeded the board's current capacity, so I soldered the actuators onto their own power bus. Our team placed first out of 42 teams from multiple colleges and universities, and the project continues as BARAA, a benchmark for the mechanical ability of prosthetic and humanoid arms, which we presented at the Northeast Robotics Colloquium 2026 at Princeton University.",
     alignment:
-      "Johnson Space Center's Robotic Systems Technology Branch develops robotic hardware and software for flight and ground systems, focusing on areas including dexterity, mobility, and controls⁵, the same challenges ARMin's tendon-driven hand takes on. Designing the elbow gearbox applied the torque and load concepts from my Physics courses, and writing the firmware applied my C++ courses to robot control and sensor feedback. O*NET lists processing sensor data, debugging robotics programs, and building and testing robots as core tasks for robotics engineers¹, and this project gave me experience in all three.",
+      "Johnson Space Center's Robotic Systems Technology Branch develops robotic systems for flight and ground use, focusing on areas such as dexterity, mobility, and controls⁵, which are the same challenges I tackled when developing ARMin. Designing the high-reduction actuator in the elbow forced me to apply concepts from my physics courses, and writing the firmware let me build on the programming skills from my C++ courses by integrating sensors and actuators. O*NET lists processing sensor data, debugging robotics programs, and building and testing robots as core tasks for robotics engineers¹, and this project gave me experience in all three.",
     image: { src: "/images/ara-full-arm.png", alt: "CAD render of the full ARMin arm, red elbow joint, black forearm and hand", wide: true },
     callouts: [
       { x: 15, y: 62, lx: 24, ly: 128, label: "2-DOF elbow driven by custom 64:1 and 4:1 planetary gearboxes" },
@@ -106,7 +106,7 @@ export const experiences = [
     description:
       "At Flores Engineering, a product engineering startup that designs and prototypes products for clients, I worked on 8+ internal and client projects. I iterated prototypes in Fusion 360, then manufactured, assembled, tested, and troubleshot them, and sourced hardware for 3+ client projects. When a prototype's screw bosses snapped under the torque of its PCB mounting screws, I thickened their outer diameter and added ribs, learning part design on the job. I also inventoried the entire shop over 4 weeks, built a new organization system, and developed 2 HTML-based internal tools.",
     alignment:
-      "The Research and Technology Mission Directorate's Advanced Research and Technology Division develops, demonstrates, and transfers new space technologies², work that depends on the same design, build, and test cycle I ran on every prototype. O*NET lists designing electromechanical equipment and testing electrical, electronic, and mechanical systems as detailed work activities for robotics engineers¹. Fixing failures like the snapped screw bosses taught me to design parts that hold up under real loads, which matters for any hardware NASA builds.",
+      "The Research and Technology Mission Directorate's Advanced Research and Technology Division develops, demonstrates, and transfers new space technologies², work that uses a design cycle similar to the one I applied to my prototypes. O*NET lists designing electromechanical equipment and testing electrical, electronic, and mechanical systems as detailed work activities for robotics engineers¹.",
   },
   {
     id: "vex",
@@ -116,7 +116,7 @@ export const experiences = [
     description:
       "Last May, my college's robotics program was close to dissolving, and when our mentor and coach nominated me to lead the team, I stepped up. Over the summer, I hosted four robotics workshops for 15+ students, and since I took over, membership has grown from 10 to 30 and our match win rate has increased from 0% to 50%. I lead CAD and prototyping, drive in matches, and keep our engineering notebook, and our robot won Robot Skills Champion at the Coast to Coast VEX U qualifier in November 2026. We are ranked 19th worldwide in VEX U Robot Skills, and three local community colleges adopted the VEX platform after observing our success.",
     alignment:
-      "NASA Force lists VIPER lunar rover operations among the mission-critical projects it staffs with early-career engineers⁶, and designing, building, and driving a mobile robot under competition deadlines is a direct starting point for that kind of work. NASA's Next Gen STEM for Careers resources feature student robotics challenges such as the Lunabotics Challenge⁷. Coordinating subteams, setting timelines, and holding them to deadlines prepared me for engineering teams where mechanical, electrical, and software work must come together on schedule.",
+      "NASA Force lists VIPER lunar rover operations among the mission-critical projects it staffs with early- to mid-career engineers⁶. Designing and driving a mobile robot within competition deadlines and constraints is a great starting point for that work. NASA's Next Gen STEM for Careers resources feature student robotics challenges such as the Lunabotics Challenge⁷. Coordinating subteams, setting timelines, and holding them to deadlines prepared me for engineering teams where mechanical, electrical, and software work must come together on schedule.",
   },
 ];
 
@@ -143,7 +143,7 @@ export const pathway = [
   },
   {
     when: "Skills to build",
-    what: "MATLAB, Simulink, and Gazebo for simulation, plus control systems and ROS¹.",
+    what: "MATLAB, simulation tools, and ROS¹.",
   },
   {
     when: "Long term",
