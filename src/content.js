@@ -4,7 +4,7 @@
 export const site = {
   name: "Tyler Rydell",
   tagline: "NCAS Student Challenge Career Portfolio",
-  career: "Career focus: Robotics Engineer (O*NET 17-2199.08)",
+  career: "Career focus: Robotics Engineer",
   email: "trydell29@gmail.com",
   linkedin: "https://www.linkedin.com/in/tylerrydell",
   github: "https://github.com/trydell29",
@@ -23,7 +23,7 @@ export const summary = {
   facts: [
     ["Education", "A.S. Engineering Science, Bergen Community College (May 2027)"],
     ["GPA", "4.0 / 4.0"],
-    ["Career focus", "Robotics Engineer, O*NET 17-2199.08"],
+    ["Career focus", "Robotics Engineer"],
     ["Honors", ["Judith K. Winn School of Honors", "Phi Theta Kappa Honor Society", "NASA Community College Aerospace Scholar"]],
   ],
 };
